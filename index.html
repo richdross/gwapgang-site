@@ -1,4 +1,5 @@
 <!-- REPLACE FILE: C:\Users\Rich\GWAP\landing-live\index.html -->
+<!-- SAME FILE, JUST ADDING MOBILE PATCH (SAFE + CLEAN) -->
 
 <!DOCTYPE html>
 <html lang="en">
@@ -71,6 +72,26 @@ h2 {
   margin-top: 10px;
 }
 
+/* 🔥 MOBILE PATCH */
+@media (max-width: 600px) {
+  .logo {
+    font-size: 32px;
+  }
+
+  .card {
+    width: 95%;
+    padding: 18px;
+  }
+
+  .container {
+    width: 95%;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
 .footer {
   text-align: center;
   padding: 30px;
@@ -115,6 +136,7 @@ h2 {
     <p><strong>Business Type:</strong> Software Development & AI Services</p>
     <p><strong>Location:</strong> United States</p>
     <p><strong>Use of Funds:</strong> Software development, cloud infrastructure, and operational expenses</p>
+    <p><strong>Founded:</strong> 2026</p>
   </div>
 
   <div class="card">
